@@ -1,0 +1,30 @@
+{
+  "name": "RodeOn — rides, fuel & documents",
+  "short_name": "RodeOn",
+  "description": "Motorcycle journey, fuel, payment, earnings and document ledger.",
+  "id": "./",
+  "start_url": "./#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b1f23",
+  "theme_color": "#1b1f23",
+  "categories": ["travel", "finance", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Start / Stop ride", "short_name": "Start/Stop", "url": "./?action=toggle#home", "icons": [{ "src": "icons/sc-ride.png", "sizes": "96x96" }] },
+    { "name": "Scan fuel QR", "short_name": "Scan QR", "url": "./?action=scan#add", "icons": [{ "src": "icons/sc-qr.png", "sizes": "96x96" }] },
+    { "name": "Import payment screenshot", "short_name": "Screenshot", "url": "./?action=import#add", "icons": [{ "src": "icons/sc-shot.png", "sizes": "96x96" }] }
+  ],
+  "share_target": {
+    "action": "./share-target",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": { "title": "title", "text": "text", "files": [{ "name": "screenshot", "accept": ["image/*"] }] }
+  }
+}
